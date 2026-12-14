@@ -4,8 +4,6 @@ I'm Joaquín Saralegui, CTO at [Factchequeado](https://factchequeado.com), based
 
 Since 2018 I've helped journalists, fact-checkers, creators and community organizations put technology to work for their communities. I lead the teams, alliances and open tools that let them adopt AI on their own terms, from a first prototype in one newsroom to infrastructure shared across the Americas. Today that work reaches about a million people a year.
 
-Since 2018, long before generative AI went mainstream, I've been building technology for public-interest journalism, always in alliance: starting small with one newsroom, then opening and expanding what works.
-
 - **~1M** people a year use Desgrabador
 - **64** outlets and organizations supported by Chequeabot, in **7** countries
 - **13** newsrooms run the open-source AI assistant
