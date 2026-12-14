@@ -1,4 +1,4 @@
-### Building shared technology for a more equitable information ecosystem.
+### Technology to amplify the people we trust.
 
 I'm Joaquín Saralegui, CTO at [Factchequeado](https://factchequeado.com), based in Buenos Aires.
 
