@@ -2,7 +2,7 @@
 
 I'm Joaquín Saralegui, CTO at [Factchequeado](https://factchequeado.com), based in Buenos Aires.
 
-Journalists, fact-checkers, creators and community organizations who listen and work for their communities. I build open tools and infrastructure that help them do more of it, not less.
+Journalists, fact-checkers, creators and community organizations who listen and work for their communities. I build open tools and infrastructure that help them reach more people.
 
 Since 2018, long before generative AI went mainstream, I've been building technology for public-interest journalism, always in alliance: starting small with one newsroom, then opening and expanding what works.
 
